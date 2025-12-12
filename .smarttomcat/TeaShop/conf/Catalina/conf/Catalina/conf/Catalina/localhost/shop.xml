@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Context docBase="D:\Project\perfume-shop-main\perfume-shop-main\PefumeMN-Website\web\WEB-INF">
+  <Resources cacheMaxSize="10240">
+    <PreResources base="D:/Project/perfume-shop-main/perfume-shop-main/out/production/perfume-shop-main" className="org.apache.catalina.webresources.DirResourceSet" webAppMount="/WEB-INF/classes"/>
+    <PostResources base="D:/Project/perfume-shop-main/perfume-shop-main/PefumeMN-Website/lib/javax.mail.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.mail.jar"/>
+    <PostResources base="D:/Project/perfume-shop-main/perfume-shop-main/PefumeMN-Website/lib/sqljdbc4.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/sqljdbc4.jar"/>
+    <PostResources base="D:/Project/perfume-shop-main/perfume-shop-main/PefumeMN-Website/lib/jakarta.servlet.jsp.jstl-api-2.0.0.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/jakarta.servlet.jsp.jstl-api-2.0.0.jar"/>
+    <PostResources base="D:/Project/perfume-shop-main/perfume-shop-main/PefumeMN-Website/lib/jakarta.servlet.jsp.jstl-2.0.0.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/jakarta.servlet.jsp.jstl-2.0.0.jar"/>
+    <PostResources base="C:/Web/apache-tomcat-10.1.31/lib/servlet-api.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/servlet-api.jar"/>
+  </Resources>
+</Context>

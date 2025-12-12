@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Context docBase="D:\Project\ClothesShop-master\ClothesShop-master\build\web" path="/PRJ301_Sp24_ClothesShop">
+      
+  <Resource auth="Container" driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver" name="DBCon" password="12345" type="javax.sql.DataSource" url="jdbc:sqlserver://localhost:1433;databaseName=ClothesShop" username="sa"/>
+  
+  <Resources cacheMaxSize="10240">
+    <PreResources base="D:/Project/ClothesShop-master/ClothesShop-master/out/production/ClothesShop-master" className="org.apache.catalina.webresources.DirResourceSet" webAppMount="/WEB-INF/classes"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/library/fluent-hc-4.5.5.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/fluent-hc-4.5.5.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/library/gson-2.8.2.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/gson-2.8.2.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/library/commons-logging-1.2.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/commons-logging-1.2.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/library/javax.mail.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.mail.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/library/sqljdbc4.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/sqljdbc4.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/library/httpclient-4.5.5.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/httpclient-4.5.5.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/library/httpcore-4.4.9.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/httpcore-4.4.9.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/build/web/WEB-INF/lib/gson-2.8.2.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/gson-2.8.2.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/build/web/WEB-INF/lib/commons-logging-1.2.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/commons-logging-1.2.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/build/web/WEB-INF/lib/httpcore-4.4.9.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/httpcore-4.4.9.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/build/web/WEB-INF/lib/javax.mail.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.mail.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/build/web/WEB-INF/lib/jstl-api.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/jstl-api.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/build/web/WEB-INF/lib/fluent-hc-4.5.5.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/fluent-hc-4.5.5.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/build/web/WEB-INF/lib/httpclient-4.5.5.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/httpclient-4.5.5.jar"/>
+    <PostResources base="D:/Project/ClothesShop-master/ClothesShop-master/build/web/WEB-INF/lib/jstl-impl.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/jstl-impl.jar"/>
+    <PostResources base="C:/Web/apache-tomcat-9.0.96/lib/servlet-api.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/servlet-api.jar"/>
+  </Resources>
+</Context>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebContextManager">
+    <option name="state">
+      <map>
+        <entry key="file://$PROJECT_DIR$/Test/src/main/webapp/addBlog.jsp" value="file://$PROJECT_DIR$/Test/src/main/webapp" />
+        <entry key="file://$PROJECT_DIR$/Test/src/main/webapp/login.jsp" value="file://$PROJECT_DIR$/Test/src/main/webapp" />
+        <entry key="file://$PROJECT_DIR$/Test/src/main/webapp/view/dashboard/staff1/fund.jsp" value="file://$PROJECT_DIR$/Test/src/main/webapp/view/dashboard/staff1" />
+        <entry key="file://$PROJECT_DIR$/src/main/webapp/view/dashboard/admin/DashboardByDay.jsp" value="file://$PROJECT_DIR$/src/main/webapp/view/dashboard/admin" />
+        <entry key="file://$PROJECT_DIR$/src/main/webapp/view/dashboard/staff1/order-manage.jsp" value="file://$PROJECT_DIR$/src/main/webapp/view/dashboard/staff1" />
+      </map>
+    </option>
+  </component>
+</project>
